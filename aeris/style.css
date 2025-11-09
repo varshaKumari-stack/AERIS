@@ -1,0 +1,495 @@
+@font-face {
+  font-family: header;
+  src: url("./fonts/LibreFranklin-VariableFont_wght.ttf");
+}
+@font-face {
+  font-family: part2;
+  src: url("./fonts/DancingScript-VariableFont_wght.ttf");
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+}
+
+body {
+  background: hsl(33.75, 21.62%, 85.49%);
+}
+
+main {
+  width: 100%;
+  display: flex;
+}
+main .view {
+  margin: auto;
+  margin-top: 2rem;
+  font-family: header;
+}
+main .view .part1 h1 {
+  text-transform: uppercase;
+  font-size: 16rem;
+  color: hsl(32.42, 66.8%, 52.75%);
+}
+main .view .part1 h1::before {
+  content: "";
+  position: absolute;
+  height: 0.1rem;
+  width: 39rem;
+  background-color: hsl(32.42, 66.8%, 52.75%);
+  top: 4rem;
+  left: 32rem;
+}
+main .view .part1 .one {
+  position: absolute;
+  margin: auto;
+  left: 3rem;
+  color: rgb(163, 161, 161);
+  margin-top: 4rem;
+  line-height: 1rem;
+}
+main .view .part1 .one p:nth-child(1) {
+  font-size: 1.3rem;
+  margin-left: 0.3rem;
+}
+main .view .part1 .one p:nth-child(3) {
+  margin-top: 1rem;
+  font-size: 1rem;
+  margin-left: 4rem;
+}
+main .view .part1 .one span:nth-child(2) {
+  margin-left: 4rem;
+  line-height: 0.1rem;
+}
+main .view .part1 .one span:nth-child(4) {
+  line-height: 0.1rem;
+  text-transform: uppercase;
+}
+main .view .part1 .one i {
+  font-size: 2.5rem;
+  color: rgb(163, 161, 161);
+  margin-left: 0.1rem;
+}
+main .view .part1 h2 {
+  font-size: 0.8rem;
+  color: hsl(32.42, 66.8%, 52.75%);
+  rotate: 290deg;
+  position: absolute;
+  left: 20rem;
+  top: 10rem;
+  text-transform: capitalize;
+}
+main .view .part1 h3 {
+  position: absolute;
+}
+main .view .part2 {
+  margin-left: -3rem;
+  margin-top: -4rem;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+}
+main .view .part2 .two {
+  background-color: hsl(31.3, 18.7%, 51.76%);
+  position: relative;
+}
+main .view .part2 .two .plus {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  bottom: 0;
+  left: -1rem;
+}
+main .view .part2 .two .plus i {
+  font-weight: 900;
+}
+main .view .part2 .two h3 {
+  position: absolute;
+  font-family: part2;
+  top: -0.8rem;
+  left: 2rem;
+  font-size: 0.5rem;
+}
+main .view .part2 .two .line {
+  position: absolute;
+  top: -4.5rem;
+  left: 2rem;
+  width: 1rem;
+  height: 8.2rem;
+  border-right: 1px solid black;
+  border-radius: 50%;
+  transform: rotate(260deg);
+}
+main .view .part2 .two .line i {
+  position: absolute;
+  margin-top: 7.5rem;
+  rotate: 90deg;
+  margin-left: 0.1rem;
+  font-size: 1.1rem;
+}
+main .view .part2 .twoo {
+  margin-left: 4rem;
+}
+main .view .part2 .twot {
+  margin-top: 1rem;
+  margin-left: 1rem;
+}
+main .view .part2 .sec {
+  position: relative;
+}
+main .view .part2 .sec > img:nth-child(1) {
+  position: absolute;
+  top: -1.5rem;
+  left: -1rem;
+  height: 6rem;
+}
+main .view .part2 .sec > img:nth-child(2) {
+  width: 100%;
+  position: absolute;
+  top: -3rem;
+  left: 3rem;
+}
+main .view .part2 .thi {
+  position: relative;
+}
+main .view .part2 .thi img {
+  position: absolute;
+  right: -3rem;
+  width: 60%;
+}
+main .view .part2 .thi i:nth-child(2) {
+  position: absolute;
+  right: 8rem;
+  top: -1.6rem;
+}
+main .view .part2 .thi i:nth-child(3) {
+  position: absolute;
+  right: 6rem;
+  top: -1.6rem;
+}
+main .view .part2 .thi i:nth-child(4) {
+  position: absolute;
+  right: 7.6rem;
+  top: 4.3rem;
+  font-size: 1.2rem;
+}
+main .view .part2 .thi i:nth-child(5) {
+  position: absolute;
+  right: 1.9rem;
+  top: -0.1rem;
+  font-size: 1.2rem;
+}
+main .view .part2 .thi i:nth-child(6) {
+  position: absolute;
+  right: 7.3rem;
+  top: 1.7rem;
+  font-size: 1.4rem;
+}
+main .view .part3 {
+  background-color: hsl(10.95, 68.84%, 39.02%);
+  border: 1px solid red;
+  margin-left: -3rem;
+  margin-right: -2rem;
+  margin-top: 0.3rem;
+  position: relative;
+  z-index: 1;
+}
+main .view .part3 .border {
+  position: absolute;
+  top: 2.5rem;
+  left: -7.5rem;
+  width: 10rem;
+  height: 5rem;
+  border-radius: 100px 100px 0 0;
+  rotate: 270deg;
+  background: hsl(31.3, 18.7%, 51.76%);
+  border: none;
+}
+main .view .part3 .border i {
+  font-size: 0.6rem;
+  margin-left: 1rem;
+  position: absolute;
+  left: 6rem;
+  top: 3rem;
+}
+main .view .part3 .border .line {
+  width: 2.1rem;
+  position: absolute;
+  border-top: 2px solid #111;
+  left: 7.1rem;
+  top: 3.9rem;
+  rotate: 40deg;
+}
+main .view .part3 .border i:nth-child(3) {
+  top: 4.5rem;
+  left: 7.8rem;
+  position: absolute;
+}
+main .view .part3 .border .line1 {
+  width: 2rem;
+  position: absolute;
+  border-top: 2px solid #111;
+  left: 7.9rem;
+  top: 6rem;
+  rotate: 100deg;
+}
+main .view .part3 .border i:nth-child(5) {
+  top: 7rem;
+  left: 7.4rem;
+  position: absolute;
+}
+main .view .part3 .border .line2 {
+  width: 3.25rem;
+  position: absolute;
+  border-top: 2px solid #111;
+  top: 9.1rem;
+  left: 7.4rem;
+  rotate: 82deg;
+}
+main .view .part3 .border i:nth-child(7) {
+  top: 10.2rem;
+  left: 7.9rem;
+  position: absolute;
+}
+main .view .part3 .border .line3 {
+  width: 3.6rem;
+  position: absolute;
+  border-top: 2px solid #111;
+  top: 11.5rem;
+  left: 8.6rem;
+  rotate: 220deg;
+}
+main .view .part3 .border i:nth-child(9) {
+  top: 12.5rem;
+  left: 10.5rem;
+  position: absolute;
+}
+main .view .part3 .border .line4 {
+  width: 3rem;
+  position: absolute;
+  border-top: 3px solid #111;
+  top: 14rem;
+  left: 10.6rem;
+  rotate: 80deg;
+}
+main .view .part3 .circle {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  bottom: 0;
+  left: -1rem;
+}
+main .view .part3 .circle i {
+  font-weight: 900;
+  margin-top: 0.5rem;
+}
+main .view .part3 .mask {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  bottom: 5rem;
+  left: -5rem;
+  background-color: #191919;
+}
+main .view .part3 .onep img {
+  margin-left: 0.6rem;
+}
+main .view .part3 .hand {
+  margin-top: 2rem;
+  width: 30%;
+}
+main .view .part3 .niddle {
+  position: absolute;
+  left: 11rem;
+  top: -5rem;
+  width: 10%;
+}
+main .view .part3 .handup {
+  position: absolute;
+  left: 4rem;
+  top: 6rem;
+  width: 8%;
+}
+main .view .part3 .root {
+  position: absolute;
+  top: -2rem;
+  width: 13%;
+}
+main .view .part3 .para {
+  position: absolute;
+  top: 7.5rem;
+  left: 17rem;
+  rotate: 5deg;
+  color: hsl(32.42, 66.8%, 52.75%);
+  font-weight: 600;
+  font-size: 1.2rem;
+  font-style: italic;
+}
+main .view .part3 .spara {
+  position: absolute;
+  top: 9.4rem;
+  left: 22rem;
+  rotate: 5deg;
+  color: hsl(32.42, 66.8%, 52.75%);
+  font-weight: 600;
+  font-size: 1.2rem;
+  font-style: italic;
+}
+main .view .part3 p {
+  width: 25%;
+  font-family: part2;
+  left: 18rem;
+  position: absolute;
+  bottom: 0.3rem;
+  font-size: 0.8rem;
+  border: 1px solid hsl(32.42, 66.8%, 52.75%);
+  text-align: center;
+  margin-left: 1rem;
+}
+main .view .part3 .gol {
+  position: absolute;
+  top: -8rem;
+  left: 32rem;
+  width: 21%;
+}
+main .view .part3 .lung {
+  position: absolute;
+  top: -5rem;
+  right: 1.2rem;
+  width: 27%;
+}
+main .view .part3 .lungline {
+  position: absolute;
+  width: 4rem;
+  border-top: 2px solid #111;
+  top: -7rem;
+  right: 9.5rem;
+  rotate: 120deg;
+}
+main .view .part3 .lungline .linelung1 {
+  position: absolute;
+  border-top: 2px solid #111;
+  top: -9rem;
+  right: 5rem;
+  rotate: 180deg;
+}
+main .view .part3 .lungline .linelung1 .lunglinetwo {
+  position: absolute;
+  border-top: 2px solid rgb(40, 39, 39);
+  width: 1.5rem;
+  right: 0.3rem;
+  top: -8.2rem;
+  rotate: 90deg;
+}
+main .view .part3 .juno {
+  position: absolute;
+  top: 1.5rem;
+  right: -2.2rem;
+  width: 7%;
+}
+main .view .part3 .linejuno {
+  position: absolute;
+  width: 4rem;
+  border-top: 2px solid #111;
+  bottom: 11rem;
+  right: -4rem;
+  rotate: 180deg;
+}
+main .view .part3 .linejuno .linejunoo {
+  position: absolute;
+  width: 8rem;
+  border-top: 2px solid #111;
+  bottom: 0.7rem;
+  top: 2.5rem;
+  right: -7rem;
+  rotate: 220deg;
+}
+main .view .part3 .cir {
+  position: absolute;
+  top: 5.3rem;
+  right: -3rem;
+  width: 8%;
+}
+main .view .part3 .yellow {
+  position: absolute;
+  bottom: 0;
+  right: -3rem;
+  width: 8%;
+  color: hsl(32.42, 66.8%, 52.75%);
+}
+main .view .part3 .black {
+  position: absolute;
+  bottom: 0;
+  right: -1.8rem;
+  width: 8%;
+}
+main .view .part3 .arrow1 {
+  position: absolute;
+  right: -0.5rem;
+  bottom: 0.7rem;
+}
+main .view .part3 .arrow1 i {
+  font-size: 0.6rem;
+  position: absolute;
+}
+main .view .part3 .arrow1 .line {
+  width: 2.1rem;
+  position: absolute;
+  border-top: 2px dotted #111;
+  right: -1.4rem;
+  bottom: 1rem;
+  rotate: 90deg;
+}
+main .view .part3 .arrow1 .lineone {
+  position: absolute;
+  right: -2.8rem;
+  bottom: -3.7rem;
+  width: 50px;
+  height: 100px;
+  border: dotted 2px #000;
+  border-color: #000 transparent transparent transparent;
+  border-radius: 50%/100px 10px 10px 20px;
+}
+main .view .part3 .arrow1 .linetwo {
+  position: absolute;
+  right: -1.4rem;
+  bottom: 1rem;
+  width: 60px;
+  height: 100px;
+  border: dotted 2px #000;
+  border-color: #000 transparent transparent transparent;
+  border-radius: 10%/100px 10px 10px 20px;
+  rotate: 90deg;
+}
+main .view .part3 .arrow1 .linetwo i {
+  font-size: 1.2rem;
+  position: absolute;
+  top: -1rem;
+  rotate: 270deg;
+  bottom: 5.2rem;
+  left: -0.1rem;
+}
+main .view .part3 .search {
+  position: absolute;
+  right: 15.4rem;
+  bottom: 6rem;
+  font-size: 1.2rem;
+}
+main .view .part3 .linehan {
+  width: 4rem;
+  position: absolute;
+  border-top: 2px solid #111;
+  top: 5rem;
+  left: 6rem;
+  rotate: 90deg;
+}
+main .view .part3 .linehanone {
+  width: 1.5rem;
+  position: absolute;
+  border-top: 2px solid #111;
+  top: 0.1rem;
+  left: 9.5rem;
+}/*# sourceMappingURL=style.css.map */
